@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        .box {background-color: yellow; padding: 10px;}
+        .box .item {background-color: green; width: 50px; height: 50px; margin: 10px;}
+        /*item - 카드유형의 디자인*/
+
+        .container{
+            display: flex;
+            /*direction에 따라서 justify content 정렬 축이바뀜*/
+            /*flex-direction: column;*/
+
+            flex-direction: row;
+            justify-content: flex-start; /*flex-start가 기본 값*/
+            justify-content: flex-end; /*아이템이 끝으로*/
+            justify-content: center; /*아이템 가운데 정렬*/
+            justify-content: space-between; /*양끝에 아이템 하나씩 붙이고 균등분배*/
+            justify-content: space-around; /*아이템 사이즈를 전부 동일하게 바꿔주면서 균등분배*/
+
+        } 
+        
+
+    </style>
+
+</head>
+
+<body>
+    
+     <h3>justify-content(주축 정렬 - 축은 direction에 의해 결정됨)</h3>
+
+        <div class="container box">
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+        </div>
+
+        <style>
+
+            .container2 {
+                display: flex;
+                height: 200px; /*높이 지정*/
+                flex-wrap: wrap; /*줄바꿈*/
+                align-items: stretch; /*strectch가 기본 값 (변형이 없는건 크기 고정 값을 설정했을 때)*/
+                align-items: flex-start; /*한줄 앞쪽으로 배치*/
+                align-items: flex-end;
+                align-items: center;
+                align-items: baseline; /*아이템 크기와 상관없이 글자 기준으로 상자를 맞춰서 정렬해줌*/
+                
+            }
+
+        </style>
+
+        <hr>
+        <h3>align-items(반대축 정렬 - 한줄 정렬)</h3>
+
+        <div class="container2 box">
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+        </div>
+        
+
+        <style>
+
+            .container3{
+                display: flex;
+                flex-wrap: wrap;
+                height: 200px;
+
+                align-content: flex-start;
+                align-content: flex-end;
+                align-content: center;
+                align-content: space-between; /*양끝 붙이고 균등분배*/
+                align-content: space-around; /*모두 다 균등분배 */
+            }
+
+        </style>
+
+        <hr>
+
+        <h3>align-content(반대축 정렬-여러줄에 대한)</h3>
+
+
+         <div class="container3 box">
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+            <div class="item">item</div>
+        </div>
+
+</body>
+</html>
